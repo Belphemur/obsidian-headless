@@ -6,7 +6,7 @@ replace github.com/1password/onepassword-sdk-go => ./internal/1passwordstub
 
 require (
 	github.com/bmatcuk/doublestar/v4 v4.10.7
-	github.com/byteness/keyring v1.16.3
+	github.com/byteness/keyring v1.16.4
 	github.com/cenkalti/backoff/v7 v7.0.3
 	github.com/djherbis/times v1.6.0
 	github.com/fsnotify/fsnotify v1.10.1
@@ -30,7 +30,7 @@ require (
 
 require (
 	github.com/1Password/connect-sdk-go v1.5.4-0.20250417152128-c154b387248b // indirect
-	github.com/1password/onepassword-sdk-go v0.4.1 // indirect
+	github.com/1password/onepassword-sdk-go v0.5.0 // indirect
 	github.com/byteness/go-keychain v0.2.0 // indirect
 	github.com/byteness/go-libsecret v0.0.0-20261025202909-3bd6b3d4cee4 // indirect
 	github.com/byteness/percent v0.2.2 // indirect
@@ -38,7 +38,7 @@ require (
 	github.com/danieljoos/wincred v1.2.3 // indirect
 	github.com/davecgh/go-spew v1.1.2-0.20180830191138-d8f796af33cc // indirect
 	github.com/dustin/go-humanize v1.1.0 // indirect
-	github.com/dvsekhvalnov/jose2go v1.11.0 // indirect
+	github.com/dvsekhvalnov/jose2go v1.13.0 // indirect
 	github.com/dylibso/observe-sdk/go v0.0.0-20240828172851-9145d8ad07e1 // indirect
 	github.com/extism/go-sdk v1.7.1 // indirect
 	github.com/go-viper/mapstructure/v2 v2.5.0 // indirect
