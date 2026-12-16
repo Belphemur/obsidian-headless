@@ -12,7 +12,7 @@ require (
 	github.com/fsnotify/fsnotify v1.10.1
 	github.com/golang-migrate/migrate/v4 v4.20.1
 	github.com/gorilla/websocket v1.5.3
-	github.com/jedisct1/go-aes-siv v1.0.0
+	github.com/jedisct1/go-aes-siv v1.0.1
 	github.com/rs/zerolog v1.35.1
 	github.com/sergi/go-diff v1.4.5
 	github.com/sony/gobreaker/v2 v2.4.0
